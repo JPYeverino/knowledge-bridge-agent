@@ -1,0 +1,5 @@
+anthropic==0.60.0
+click==8.1.8
+pathlib==1.0.1
+pytest==8.4.1
+pytest-asyncio==1.1.0
